@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "Export Field Filter",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Adds BibLaTeX and BibTeX export formats that can leave out the abstract, the file paths, the content of the Extra field and the URL of items with a DOI",
   "author": "Alexander Menzel",
   "homepage_url": "https://github.com/Santuzius/zotero-export-field-filter",

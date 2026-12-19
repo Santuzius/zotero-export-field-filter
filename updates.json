@@ -3,8 +3,8 @@
     "export-field-filter@santuzius.github.io": {
       "updates": [
         {
-          "version": "0.1.0",
-          "update_link": "https://github.com/Santuzius/zotero-export-field-filter/releases/download/v0.1.0/zotero-export-field-filter.xpi",
+          "version": "1.0.0",
+          "update_link": "https://github.com/Santuzius/zotero-export-field-filter/releases/download/v1.0.0/zotero-export-field-filter.xpi",
           "applications": {
             "zotero": {
               "strict_min_version": "7.0"
